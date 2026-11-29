@@ -4,7 +4,7 @@
 
 **Section:** BSIT 3.2
 
-**Date:** November 20, 2026
+**Date:** November 24, 2026
 
 **Course:** PC16 – Mobile Development with Lab
 
